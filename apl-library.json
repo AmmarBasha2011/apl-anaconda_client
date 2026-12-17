@@ -1,0 +1,20 @@
+{
+  "name": "anaconda_client",
+  "package": "anaconda-client",
+  "version": "1.0.0",
+  "title": "مكتبة anaconda_client للغة APL",
+  "description": "مكتبة anaconda_client للغة APL. كلمات عربية للغة APL تلف حزمة binstar_client.",
+  "entry": "anaconda_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "anaconda-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "anaconda_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-anaconda_client"
+}
