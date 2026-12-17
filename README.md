@@ -1,11 +1,11 @@
-# مكتبة anaconda_client للغة APL
+# مكتبة binstar_client للغة APL
 
-مكتبة anaconda_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `binstar_client`.
+مكتبة binstar_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `binstar_client`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل anaconda_client
+عمار مكتبة تحميل binstar_client
 ```
 
 أو من داخل مشروعك:
