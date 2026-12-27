@@ -3,7 +3,7 @@
   "package": "anaconda-client",
   "version": "1.0.0",
   "title": "مكتبة binstar_client للغة APL",
-  "description": "مكتبة binstar_client للغة APL. كلمات عربية للغة APL تلف حزمة binstar_client.",
+  "description": "مكتبة binstar_client للغة APL. كلمات عربية للغة APL تلف حزمة binstar_client. anaconda-client (~) is ours, not upstream's: the row installed nothing and its module comes from this distribution.",
   "entry": "anaconda_client_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
