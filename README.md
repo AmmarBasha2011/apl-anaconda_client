@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة binstar_client للغة APL
 
 مكتبة binstar_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `binstar_client`.
